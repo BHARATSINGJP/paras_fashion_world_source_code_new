@@ -42,14 +42,14 @@ const Header = () => {
               {link.name}
             </Link>
           ))}
-          <a href="tel:+919876543210" className="header-call-btn mobile-only">
+          <a href="tel:+919146264484" className="header-call-btn mobile-only">
             <Phone size={18} />
             Call Now
           </a>
         </nav>
 
         <div className="header-actions">
-          <a href="tel:+919876543210" className="header-call-btn desktop-only">
+          <a href="tel:+919146264484" className="header-call-btn desktop-only">
             <Phone size={18} />
             Call Now
           </a>

@@ -3,7 +3,7 @@ import { ShoppingBag } from 'lucide-react';
 
 const ProductCard = ({ image, title, price, category }) => {
   const handleWhatsAppInquiry = () => {
-    const phoneNumber = '919876543210';
+    const phoneNumber = '919146264484';
     const message = encodeURIComponent(`Hi! I'm interested in ${title} (${category}) - ₹${price}`);
     window.open(`https://wa.me/${phoneNumber}?text=${message}`, '_blank');
   };

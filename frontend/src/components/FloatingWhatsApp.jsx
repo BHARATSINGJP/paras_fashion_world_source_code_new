@@ -21,7 +21,7 @@ const FloatingWhatsApp = () => {
   }, []);
 
   const handleWhatsAppClick = () => {
-    const phoneNumber = '919876543210';
+    const phoneNumber = '919146264484';
     const message = encodeURIComponent('Hello! I am interested in your fashion collection.');
     window.open(`https://wa.me/${phoneNumber}?text=${message}`, '_blank');
   };

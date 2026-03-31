@@ -5,7 +5,7 @@ import ProductCard from '../components/ProductCard';
 
 const Home = () => {
   const handleWhatsAppClick = () => {
-    const phoneNumber = '919876543210';
+    const phoneNumber = '919146264484';
     const message = encodeURIComponent('Hello! I am interested in your fashion collection.');
     window.open(`https://wa.me/${phoneNumber}?text=${message}`, '_blank');
   };
@@ -153,7 +153,7 @@ const Home = () => {
             <h2 className="cta-title">Visit Our Store Today!</h2>
             <p className="cta-subtitle">Experience the best fashion collection in Malegaon, Nashik</p>
             <div className="cta-buttons">
-              <a href="tel:+919876543210" className="btn btn-primary">
+              <a href="tel:+919146264484" className="btn btn-primary">
                 <Phone size={20} />
                 Call Now
               </a>

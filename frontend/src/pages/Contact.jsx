@@ -24,7 +24,7 @@ const Contact = () => {
     setFormSubmitted(true);
     
     // Also send via WhatsApp
-    const phoneNumber = '919876543210';
+    const phoneNumber = '919146264484';
     const message = encodeURIComponent(
       `New Contact Form Submission:\n\nName: ${formData.name}\nPhone: ${formData.phone}\nMessage: ${formData.message}`
     );
@@ -41,14 +41,14 @@ const Contact = () => {
     {
       icon: Phone,
       title: 'Phone',
-      detail: '+91 9876543210',
-      link: 'tel:+919876543210'
+      detail: '+91 9146264484',
+      link: 'tel:+919146264484'
     },
     {
       icon: MessageCircle,
       title: 'WhatsApp',
       detail: 'Chat with us',
-      link: 'https://wa.me/919876543210'
+      link: 'https://wa.me/919146264484'
     },
     {
       icon: Mail,
@@ -59,7 +59,7 @@ const Contact = () => {
     {
       icon: MapPin,
       title: 'Location',
-      detail: 'Malegaon, Nashik, Maharashtra',
+      detail: 'Behind New Tehsil Karyala, opp. MG Petrol Pump, Soygaon, Malegaon, Maharashtra 423203',
       link: '#map'
     }
   ];
@@ -181,19 +181,20 @@ const Contact = () => {
                 <h3 className="info-card-title">Visit Our Store</h3>
                 <p className="info-text">
                   Shree Paras Fashion World<br />
-                  Malegaon, Nashik<br />
-                  Maharashtra, India
+                  Behind New Tehsil Karyala, opp. MG Petrol Pump<br />
+                  Soygaon, Malegaon<br />
+                  Maharashtra 423203, India
                 </p>
               </div>
 
               <div className="quick-contact">
                 <h3 className="quick-contact-title">Quick Contact</h3>
-                <a href="tel:+919876543210" className="btn btn-outline btn-full">
+                <a href="tel:+919146264484" className="btn btn-outline btn-full">
                   <Phone size={20} />
                   Call Now
                 </a>
                 <a
-                  href="https://wa.me/919876543210"
+                  href="https://wa.me/919146264484"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn btn-primary btn-full"
@@ -213,7 +214,7 @@ const Contact = () => {
           <div className="map-wrapper">
             <iframe
               title="Shree Paras Fashion World Location"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d59668.15917481487!2d74.49617482167968!3d20.557392299999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bdded0000000001%3A0x7b8f1c37b9c84d8f!2sMalegaon%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3747.8826234567!2d74.54321!3d20.54321!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjDCsDMyJzM1LjYiTiA3NMKwMzInMzUuNiJF!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin"
               width="100%"
               height="450"
               style={{ border: 0 }}

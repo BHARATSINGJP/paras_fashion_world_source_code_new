@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { MapPin, Phone, Mail, Facebook, Instagram } from 'lucide-react';
+import { MapPin, Phone, Mail, Facebook } from 'lucide-react';
 
 const Footer = () => {
   return (
@@ -13,11 +13,8 @@ const Footer = () => {
               Your trusted fashion destination in Malegaon offering stylish and affordable clothing for the entire family.
             </p>
             <div className="social-links">
-              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="social-link">
+              <a href="https://www.facebook.com/ShreeParasFashionworld/" target="_blank" rel="noopener noreferrer" className="social-link">
                 <Facebook size={20} />
-              </a>
-              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="social-link">
-                <Instagram size={20} />
               </a>
             </div>
           </div>
@@ -48,11 +45,11 @@ const Footer = () => {
             <ul className="footer-contact">
               <li>
                 <MapPin size={18} />
-                <span>Malegaon, Nashik, Maharashtra, India</span>
+                <span>Behind New Tehsil Karyala, opp. MG Petrol Pump, Soygaon, Malegaon, Maharashtra 423203</span>
               </li>
               <li>
                 <Phone size={18} />
-                <span>+91 9876543210</span>
+                <span>+91 9146264484</span>
               </li>
               <li>
                 <Mail size={18} />
@@ -64,7 +61,7 @@ const Footer = () => {
 
         <div className="footer-bottom">
           <p>&copy; 2024 Shree Paras Fashion World. All rights reserved.</p>
-          <p>Malegaon, Nashik | Latest Fashion Trends</p>
+          <p>Soygaon, Malegaon | Latest Fashion Trends</p>
         </div>
       </div>
     </footer>
